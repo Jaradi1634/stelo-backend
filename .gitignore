@@ -1,0 +1,16 @@
+# Java / Maven
+**/target/
+**/.mvn/
+**/out/
+
+# IntelliJ IDEA
+.idea/
+**/*.iml
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+**/logs/
+*.log
